@@ -1,0 +1,31 @@
+date,product,region,units,revenue
+2024-01-15,Cloud Platform,Asia Pacific,34,3123.38
+2024-01-21,Cloud Platform,Asia Pacific,114,9874.89
+2024-01-24,Cloud Platform,Latin America,101,8581.90
+2024-02-09,Mobile App,Europe,52,1013.94
+2024-02-26,Cloud Platform,Latin America,62,5567.26
+2024-02-29,Analytics Pro,Europe,69,3415.49
+2024-03-02,Mobile App,Asia Pacific,12,222.09
+2024-03-08,AI Assistant,Europe,22,2766.09
+2024-03-09,Mobile App,Latin America,13,239.86
+2024-03-11,Analytics Pro,North America,36,1715.17
+2024-03-12,Analytics Pro,Latin America,63,3128.89
+2024-03-27,Cloud Platform,Europe,18,1536.76
+2024-03-29,Analytics Pro,Asia Pacific,82,3923.38
+2024-04-04,Mobile App,Europe,50,922.40
+2024-04-08,AI Assistant,North America,53,6902.56
+2024-04-26,AI Assistant,Europe,5,674.27
+2024-04-28,Cloud Platform,Europe,53,4608.48
+2024-05-05,Analytics Pro,Asia Pacific,7,329.69
+2024-05-09,Mobile App,Europe,18,354.67
+2024-05-17,Analytics Pro,Latin America,20,1026.37
+2024-05-21,AI Assistant,North America,42,5596.47
+2024-05-21,AI Assistant,Asia Pacific,115,15491.35
+2024-05-29,Mobile App,Latin America,56,1049.32
+2024-05-31,Analytics Pro,North America,59,2755.64
+2024-06-04,Mobile App,North America,86,1580.26
+2024-06-09,Analytics Pro,Europe,25,1260.78
+2024-06-13,Analytics Pro,Asia Pacific,48,2260.64
+2024-06-16,Mobile App,Europe,68,1278.52
+2024-06-27,Analytics Pro,Europe,59,2844.82
+2024-06-29,Mobile App,Europe,13,235.78

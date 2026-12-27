@@ -1,0 +1,38 @@
+# Secrets — never bake into image; pass at runtime via --env-file / platform secrets
+.env
+.env.*
+!.env.example
+
+# VCS / IDE / OS
+.git
+.gitignore
+.github
+.vscode
+.idea
+.DS_Store
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit local state
+.streamlit/secrets.toml
+
+# Data / outputs that should not ship in the demo image
+# (samples/sample_data.csv is intentionally included — it is small demo data)
+*.parquet
+*.pkl
+outputs/
+uploads/
+
+# Docs / deployment pack itself is harmless to exclude if copied alongside app
+# (uncomment only if these live at repo root and bloat the image)
+# DEPLOY.md
+# hf-space-README.md

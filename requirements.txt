@@ -1,0 +1,9 @@
+# Resolved and tested on CPython 3.12.13 (see tests/TESTING.md).
+# Upstream used loose >= pins for most deps; pinned here for reproducibility.
+streamlit==1.41.1
+openai==3.76.1
+duckdb==2.0.1
+pandas==2.3.3
+numpy==2.5.5
+agno==3.3.6
+openpyxl==3.1.5

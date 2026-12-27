@@ -1,0 +1,17 @@
+# Local demo only. No API key goes in .env — DataPilot AI is BYOK:
+# paste your OpenAI key into the sidebar after the app starts.
+# Usage:
+#   docker compose up --build
+#   open http://localhost:8501
+# Stop: docker compose down
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8501:8501"
+    environment:
+      # Optional: default model ID (also settable in the sidebar UI).
+      - OPENAI_MODEL=${OPENAI_MODEL:-}
+    restart: unless-stopped
